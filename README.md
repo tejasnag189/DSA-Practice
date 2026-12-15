@@ -18,6 +18,7 @@
 | [0013-roman-to-integer](https://github.com/tejasnag189/DSA-Practice/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/tejasnag189/DSA-Practice/tree/main/0069-sqrtx/) | Easy |
 | [0189-rotate-array](https://github.com/tejasnag189/DSA-Practice/tree/main/0189-rotate-array/) | Medium |
+| [0231-power-of-two](https://github.com/tejasnag189/DSA-Practice/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/tejasnag189/DSA-Practice/tree/main/0268-missing-number/) | Easy |
 | [0326-power-of-three](https://github.com/tejasnag189/DSA-Practice/tree/main/0326-power-of-three/) | Easy |
 | [0367-valid-perfect-square](https://github.com/tejasnag189/DSA-Practice/tree/master/0367-valid-perfect-square) |
@@ -92,6 +93,7 @@
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0231-power-of-two](https://github.com/tejasnag189/DSA-Practice/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/tejasnag189/DSA-Practice/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/tejasnag189/DSA-Practice/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0645-set-mismatch](https://github.com/tejasnag189/DSA-Practice/tree/main/0645-set-mismatch/) | Easy |
@@ -102,6 +104,7 @@
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0231-power-of-two](https://github.com/tejasnag189/DSA-Practice/tree/main/0231-power-of-two/) | Easy |
 | [0326-power-of-three](https://github.com/tejasnag189/DSA-Practice/tree/main/0326-power-of-three/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
